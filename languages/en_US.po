@@ -12,6 +12,10 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: AHX WP i18n\n"
 
+#: template-full-width.php
+msgid "Volle Breite"
+msgstr "Full width"
+
 #: functions.php
 msgid "Frontend-Darstellung"
 msgstr "Frontend appearance"

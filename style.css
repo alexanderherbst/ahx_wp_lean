@@ -4,7 +4,7 @@ Theme URI: https://familie-herbst.net/ahx/
 Author: Alexander Herbst
 Author URI: https://ahx.familie-herbst.net/
 Description: Ein einfaches, responsives Lean-Theme mit Navigation bis Ebene 2.
-Version: v1.7.0
+Version: v1.8.0
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: ahx_wp_lean
@@ -153,6 +153,20 @@ pre, code {
     margin: 0 auto;
     padding: 0 20px;
     box-sizing: border-box;
+}
+
+.container--full-width {
+    max-width: none;
+}
+
+.container--full-width .entry-content > * {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.post-featured-image-title .container--full-width .entry-title {
+    margin-left: 0;
+    margin-right: 0;
 }
 
 .post-featured-image {

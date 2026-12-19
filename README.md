@@ -9,6 +9,18 @@ Kleines, responsives WordPress-Theme mit Fokus auf Einfachheit, Zugänglichkeit 
 - Enqueue-Optimierungen (Cache-Busting via `filemtime`, Skript im Footer)
 - Automatisch angelegtes Default-Menu beim Theme-Aktivieren
 - Benutzerbezogener heller/dunkler Farbmodus mit automatischer Systemeinstellung
+- Pro Seite wählbare volle Inhaltsbreite oder die bestehende zentrierte Darstellung
+
+## Seitenbreite
+Im Seiteneditor unter **Seite → Template** das Template **Volle Breite**
+auswählen und die Seite aktualisieren. Das Standard-Template behält die bisherige
+zentrierte Breite und die eingestellten Modulränder bei. Bei voller Breite entfallen
+die seitliche Begrenzung und die seitlichen Standardränder der direkten
+Inhaltselemente. Wie beim Footer bleiben links und rechts 20 Pixel Abstand zum
+Seitenrand; vertikale Abstände bleiben erhalten. Kopf- und Fußbereich sowie
+die Darstellung von Beiträgen und anderen Seiten sind davon nicht betroffen.
+Einzelne Plugins oder Inhaltselemente können weiterhin eigene Breiten oder
+Innenabstände vorgeben.
 
 ## Farbmodus
 Unter **Profil bearbeiten → Frontend-Darstellung → Farbmodus** kann jeder

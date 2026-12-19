@@ -3,6 +3,9 @@ msgstr ""
 "Project-Id-Version: ahx_wp_lean\n"
 "POT-Creation-Date: 2026-03-15 11:44+0000\n"
 "MIME-Version: 1.0\n\"\n"Content-Type: text/plain; charset=UTF-8\n\"\n"Content-Transfer-Encoding: 8bit\n\"\n
+#: template-full-width.php
+msgid "Volle Breite"
+msgstr ""
 #: functions.php
 msgid "Frontend-Darstellung"
 msgstr ""

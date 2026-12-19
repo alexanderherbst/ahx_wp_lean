@@ -1,4 +1,5 @@
 <?php
+$container_class = is_page_template('template-full-width.php') ? 'container container--full-width' : 'container';
 get_header();
 ?>
 
@@ -17,14 +18,14 @@ get_header();
                         <?php the_post_thumbnail('full'); ?>
                         <?php if ($show_page_title) : ?>
                             <header class="entry-header post-featured-image-title">
-                                <div class="container">
+                                <div class="<?php echo esc_attr($container_class); ?>">
                                     <h1 class="entry-title"><?php the_title(); ?></h1>
                                 </div>
                             </header>
                         <?php endif; ?>
                     </div>
                 <?php endif; ?>
-                <div class="container">
+                <div class="<?php echo esc_attr($container_class); ?>">
                     <?php if (!$has_post_thumbnail && $show_page_title) : ?>
                         <header class="entry-header">
                             <h1 class="entry-title"><?php the_title(); ?></h1>
@@ -39,7 +40,7 @@ get_header();
         endwhile;
     else :
         ?>
-        <div class="container">
+        <div class="<?php echo esc_attr($container_class); ?>">
             <p><?php echo esc_html__('Keine Seite gefunden.', 'ahx_wp_lean'); ?></p>
         </div>
         <?php

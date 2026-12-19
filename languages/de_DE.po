@@ -9,6 +9,10 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: AHX WP i18n\n"
 
+#: template-full-width.php
+msgid "Volle Breite"
+msgstr "Volle Breite"
+
 #: C:/wamp64/www/wordpress/wp-content/themes/ahx_wp_lean/functions.php
 msgid "1. Basis & Kontakt"
 msgstr "1. Basis & Kontakt"
